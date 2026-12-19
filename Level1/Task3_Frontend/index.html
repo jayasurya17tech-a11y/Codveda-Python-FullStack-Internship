@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Management</h1>
+        <p>Manage your students easily</p>
+    </header>
+
+    <main class="container">
+        <section class="welcome">
+            <h2>Welcome Back!</h2>
+            <p>Manage student records from one place.</p>
+        </section>
+
+        <section class="dashboard">
+            <div class="card">
+                <h3>Total Students</h3>
+                <p id="studentCount">0</p>
+            </div>
+            <div class="card">
+                <h3>Available Courses</h3>
+                <p>4</p>
+            </div>
+            <div class="card">
+                <h3>Status</h3>
+                <p>Active</p>
+            </div>
+        </section>
+
+        <section class="student-section">
+            <h2>Student Records</h2>
+            <input type="text" id="searchInput" placeholder="Search students...">
+
+            <form id="studentForm">
+                <input type="text" id="studentName" placeholder="Student Name" required>
+                <input type="email" id="studentEmail" placeholder="Email Address" required>
+                <input type="text" id="studentCourse" placeholder="Course" required>
+                <button type="submit">Add Student</button>
+            </form>
+
+            <div id="studentList"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Student Management Dashboard</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
