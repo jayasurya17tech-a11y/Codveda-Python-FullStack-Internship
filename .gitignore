@@ -18,3 +18,4 @@ Thumbs.dbmain.py
 
 Thumbs.db
 main.py
+*.sqlite3
